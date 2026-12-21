@@ -1,0 +1,524 @@
+/* ==============================
+          GENERAL /PAGE
+============================== */
+
+body {
+    color: #0a0a06;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffefa;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+hr {
+    width: 100%;
+    height: 4px;
+    background-color: rgb(167, 144, 18);
+    border: none;
+    margin: 0;
+}
+
+/* ==============================
+          HEADER / BRAND
+============================== */
+
+
+header {
+    min-height: 88px;
+    padding: 16px max(24px, calc((100% - 1376px) / 2));
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: #fffefa;
+
+}
+
+#logo {
+    height: auto;
+    width: 52px;
+ 
+}
+
+#milijooli {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #273044;
+}
+
+
+
+
+/* ==============================
+          NAVIGATION
+============================== */
+
+.navbar {
+    margin-left: auto;
+    padding: 0;
+  
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+    font-size: 15px;
+    color: #182033;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 12px 0;
+    transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-2px) scale(1.15);
+
+}
+
+.nav-links .active {
+    color: #182033;
+    font-weight: 600;
+    border-bottom: 2px solid #ffcd00;
+}
+
+
+
+/* ==============================
+          HERO
+============================== */
+
+.hero {
+    max-width: 1440px;
+    min-height: 800px;
+    margin: 0 auto;
+    padding: 60px 32px 120px;
+    box-sizing: border-box;
+    
+    
+    display: grid;
+    grid-template-columns: 48% 52%;
+    align-items: center;
+    gap: 0px;
+
+    position: relative;
+    
+    
+}
+
+
+.hero-text {
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+    
+}
+
+.hero-kicker {
+    margin: 0 0 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #20bd78;    
+}
+
+.hero-kicker::after {
+    content: "";
+    width: 45px;
+    height: 1px;
+    background-color: currentColor;
+}
+
+.hero-text h1 {
+    margin: 0 0 48px;
+    font-family: Arial, sans-serif;
+    font-size: clamp(40px, 4.5vw, 66px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -3px;
+    color: #080808;
+
+
+}
+
+.highlight {
+    display: block;
+    width: fit-content;
+    position: relative;
+    color: #ffc400;
+}
+
+.highlight::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    bottom: -22px;
+
+    width: 150px;
+    height: 9px;
+    border-top: 5px solid #ffc400;
+    border-radius: 50%;
+    transform: rotate(-5deg);
+}
+
+.hero-text p {   
+    max-width: 600px;
+
+}
+.hero-description{
+    max-width: 440px;
+    margin: 0 0 28px;
+    
+    font-size: 19px;
+    line-height: 1.6;
+    color: #526077;
+}
+/* ==============================
+          HERO VISUALS
+============================== */
+
+.hero-visual {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-bottom: 40px;
+}
+
+.hero-visual img {
+    display: block;
+    width: 140%;
+    max-width: none;
+    height: auto;
+    margin-left: -25%
+    
+}
+
+/* ==============================
+          HERO BUTTONS
+============================== */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.hero-buttons a {
+    padding: 17px 28px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight:  600;
+    
+    transition: transform 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.primary-btn {
+    color: #101010;;
+    background-color: #ffd21a;
+    border-color: ffca00;
+}
+
+.primary-btn::after {
+    content: "→";
+    margin-left: 16px;
+}
+
+.hero-buttons .secondary-btn {
+    color: #182033;
+    background-color: transparent;
+    border: 1px solid #a6aebc;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-2px) scale(1.03);
+    
+}
+
+.primary-btn:hover {
+    background-color: #f5c400;
+}
+
+.secondary-btn:hover {
+    background-color: #f1f3f5;
+}
+
+/* ==============================
+          EXPLORE BY ROLES
+============================== */
+
+.hero-scroll {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 12px;
+    color: #526077;
+}
+
+.scroll-mouse {
+    width: 22px;
+    height: 34px;
+    border: 2px solid #263249;
+    border-radius: 14px;
+    position: relative;
+}
+
+.scroll-mouse::after {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 9px;
+    width: 2px;
+    height: 8px;
+    background-color: #263249;
+}
+
+.explore-roles {
+    padding: 50px max(24px, calc((100% - 1376px) / 2));
+    background-color: #f0fdfd;
+}
+
+.explore-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.explore-heading h2 {
+    margin: 0;
+    font-size: 36px;
+    color: #182033;
+}
+
+.explore-heading a {
+    padding: 14px 22px;
+    border: 1px solid #657084;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    gap: 40px;
+    padding: 50px;
+}
+
+.card {
+    text-align: center;
+    border: double 3px gold;
+    border-radius: 50px;
+    padding: 0px;
+    transition: transform 0.2s ease;
+    width: 220px;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #b5f8d2;
+
+}
+    
+
+
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+}
+
+.card img {
+    border: solid gold;
+    object-fit: cover;
+    height: 150px;
+    width: 150px;
+    border-radius: 80px;
+    margin: 10px;
+
+}
+
+.cards a {
+    display: flex;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==============================
+          FOOTER
+============================== */
+
+footer {
+    margin-top: 100px;
+    color: grey;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.about {
+    color: #074db6;
+    transition: color 0.2s ease;
+    text-decoration: none;
+    
+}
+
+.about:hover {
+    color: #003366;
+    cursor: pointer;
+}
+
+
+
+/* ==============================
+   RESPONSIVE / SMALLER SCREENS
+============================== */
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        padding: 48px 24px;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(36px, 6vw, 60px);
+    }
+}
+
+
+
+/* ==============================
+   HERO COMMUNITY DETAILS
+============================== */
+
+.hero-stats {
+    display: flex;
+    margin-top: 48px;
+}
+
+.hero-stats > div {
+    padding: 0 30px;
+    border-right: 1px solid #e1e5eb;
+}
+
+.hero-stats > div:first-child {
+    padding-left: 0;
+}
+
+.hero-stats > div:last-child {
+    border-right: none;
+}
+
+.hero-stats strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 30px;
+    color: #182033;
+}
+
+.hero-stats span,
+.hero-community {
+    font-size: 14px;
+    color: #526077;
+}
+
+.hero-community {
+    margin-top: 32px;
+}
+
+.hero-community small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
